@@ -6,6 +6,8 @@ Hello, this is a library containing a decent Perlin noise generator.
 
 You can use to generate textures, terrain and more!
 
+Partially based on this great article, consider checking it out: https://rtouti.github.io/graphics/perlin-noise-algorithm
+
 ## Pros:
 
 - Simple to use

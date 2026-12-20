@@ -189,7 +189,7 @@ public class PerlinNoiseGenerator : IPerlinNoiseGenerator
     var vec1F = Vector256.Create(1f);
     var vec1Int = Vector256.Create(1);
     
-    var gradientX = Vector256.ConvertToSingle(Vector256.ShiftRightLogical(indices, 1)) * vec2F - vec1F; // doesn't work
+    var gradientX = Vector256.ConvertToSingle(Vector256.ShiftRightLogical(indices, 1)) * vec2F - vec1F;
     var gradientY = Vector256.ConvertToSingle(indices & vec1Int) * vec2F - vec1F;
     
     return (gradientX, gradientY);
