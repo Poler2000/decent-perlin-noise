@@ -1,6 +1,6 @@
 ﻿using System.Drawing;
 
-namespace DecentPerlinNoise.Visualisation;
+namespace DecentPerlinNoise.Visualisation.Palettes;
 
 public interface IPalette
 {
