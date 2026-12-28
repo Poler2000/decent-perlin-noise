@@ -1,4 +1,5 @@
 # decent-data-generator
+[![Build and test](https://github.com/Poler2000/decent-perlin-noise/actions/workflows/ci.yml/badge.svg)](https://github.com/Poler2000/decent-perlin-noise/actions/workflows/ci.yml)
 
 <img src="img/black_white.png" alt="noise" width="512"/>
 
